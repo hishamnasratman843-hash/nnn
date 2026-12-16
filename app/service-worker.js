@@ -1,4 +1,4 @@
-const CACHE_NAME = 'act-manager-v68-offline-20261216';
+const CACHE_NAME = 'act-manager-v69-android-20261216';
 const APP_SHELL = ['./', './index.html', './style.css', './script.js', './act-workspace-persistence.js', './fix-activation.js', './customer-contact.js', './owner-console.js', './act-control-config.js', './i18n-en.js', './pwa-install.js', './act-pro.js', './act-fixes.js', './act-fixes.css', './act-maint.js', './act-maint.css', './verify.html', './download.html', './subscription-ui.js', './manifest.json', './download-config.js', './vendor/qrcode.min.js', './repair-tracking.html', './icons/icon-192.png', './icons/icon-512.png'];
 const FIREBASE_CDN = 'https://www.gstatic.com';
 const FIREBASE_MODULES = ['app', 'auth', 'firestore'].map(name => `${FIREBASE_CDN}/firebasejs/12.19.0/firebase-${name}.js`);
